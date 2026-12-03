@@ -1,0 +1,22 @@
+[
+  {
+    "id": "mon_sarahsaurus",
+    "fg": "mon_sarahsaurus",
+    "bg": "shadow_64x64_medium"
+  },
+  {
+    "id": "mon_skarahsaurus",
+    "fg": "mon_skarahsaurus",
+    "bg": "shadow_64x64_medium"
+  },
+  {
+    "id": "mon_zarahsaurus",
+    "fg": "mon_zarahsaurus",
+    "bg": "shadow_64x64_medium"
+  },
+  {
+    "id": "mon_zarahsaurus_brute",
+    "fg": "mon_zarahsaurus_brute",
+    "bg": "shadow_64x64_medium"
+  }
+]
