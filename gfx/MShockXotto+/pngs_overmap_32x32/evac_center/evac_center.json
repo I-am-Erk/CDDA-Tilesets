@@ -1,0 +1,47 @@
+[
+  {
+    "id": "evac_center_19",
+    "fg": [ "evac_center_NW_north", "evac_center_NW_west", "evac_center_NW_south", "evac_center_NW_east" ],
+    "rotates": true
+  },
+  {
+    "id": "evac_center_18",
+    "fg": [ "evac_center_N_north", "evac_center_N_west", "evac_center_N_south", "evac_center_N_east" ],
+    "rotates": true
+  },
+  {
+    "id": "evac_center_17",
+    "fg": [ "evac_center_NE_north", "evac_center_NE_west", "evac_center_NE_south", "evac_center_NE_east" ],
+    "rotates": true
+  },
+  {
+    "id": "evac_center_14",
+    "fg": [ "evac_center_W_north", "evac_center_W_west", "evac_center_W_south", "evac_center_W_east" ],
+    "rotates": true
+  },
+  {
+    "id": "evac_center_13",
+    "fg": [ "evac_center_M_north", "evac_center_M_west", "evac_center_M_south", "evac_center_M_east" ],
+    "rotates": true
+  },
+  {
+    "id": "evac_center_12",
+    "fg": [ "evac_center_E_north", "evac_center_E_west", "evac_center_E_south", "evac_center_E_east" ],
+    "rotates": true
+  },
+  {
+    "id": "evac_center_9",
+    "fg": [ "evac_center_SW_north", "evac_center_SW_west", "evac_center_SW_south", "evac_center_SW_east" ],
+    "rotates": true
+  },
+  {
+    "id": "evac_center_8",
+    "fg": [ "evac_center_S_north", "evac_center_S_west", "evac_center_S_south", "evac_center_S_east" ],
+    "rotates": true
+  },
+  {
+    "id": "evac_center_7",
+    "fg": [ "evac_center_SE_north", "evac_center_SE_west", "evac_center_SE_south", "evac_center_SE_east" ],
+    "rotates": true
+  }
+]
