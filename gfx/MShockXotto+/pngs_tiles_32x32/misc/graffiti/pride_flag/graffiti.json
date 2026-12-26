@@ -1,0 +1,65 @@
+[
+  {
+    "id": [ "graffiti_PRIDE_FLAG", "graffiti_GAY_FLAG", "graffiti_GAY" ],
+    "fg": "graffiti_PRIDE_FLAG"
+  },
+  {
+    "id": [ "graffiti_LESBIAN_FLAG", "graffiti_LESBIAN" ],
+    "fg": "graffiti_LESBIAN_FLAG"
+  },
+  {
+    "id": [ "graffiti_BISEXUAL_FLAG", "graffiti_BI_FLAG", "graffiti_BISEXUAL", "graffiti_BI" ],
+    "fg": "graffiti_BISEXUAL_FLAG"
+  },
+  {
+    "id": [ "graffiti_TRANS_FLAG", "graffiti_TRANSGENDER_FLAG", "graffiti_TRANS", "graffiti_TRANSGENDER" ],
+    "fg": "graffiti_TRANS_FLAG"
+  },
+  {
+    "id": "graffiti_PROGRESS_PRIDE_FLAG",
+    "fg": "graffiti_PROGRESS_PRIDE_FLAG"
+  },
+  {
+    "id": [ "graffiti_ASEXUAL_FLAG", "graffiti_ACE_FLAG", "graffiti_ASEXUAL", "graffiti_ACE" ],
+    "fg": "graffiti_ASEXUAL_FLAG"
+  },
+  {
+    "id": [ "graffiti_AGENDER_FLAG", "graffiti_AGENDER" ],
+    "fg": "graffiti_AGENDER_FLAG"
+  },
+  {
+    "id": [ "graffiti_AROMANTIC_FLAG", "graffiti_ARO_FLAG", "graffiti_AROMANTIC", "graffiti_ARO" ],
+    "fg": "graffiti_AROMANTIC_FLAG"
+  },
+  {
+    "id": [ "graffiti_GENDERQUEER_FLAG", "graffiti_GENDERQUEER" ],
+    "fg": "graffiti_GENDERQUEER_FLAG"
+  },
+  {
+    "id": [ "graffiti_GENDERFLUID_FLAG", "graffiti_GENDERFLUID" ],
+    "fg": "graffiti_GENDERFLUID_FLAG"
+  },
+  {
+    "id": [ "graffiti_INTERSEX_FLAG", "graffiti_INTERSEX" ],
+    "fg": "graffiti_INTERSEX_FLAG"
+  },
+  {
+    "id": [
+      "graffiti_NONBINARY_FLAG",
+      "graffiti_NB_FLAG",
+      "graffiti_ENBY_FLAG",
+      "graffiti_NONBINARY",
+      "graffiti_NB",
+      "graffiti_ENBY"
+    ],
+    "fg": "graffiti_NONBINARY_FLAG"
+  },
+  {
+    "id": [ "graffiti_PANSEXUAL_FLAG", "graffiti_PAN_FLAG", "graffiti_PANSEXUAL" ],
+    "fg": "graffiti_PANSEXUAL_FLAG"
+  },
+  {
+    "id": [ "graffiti_POLYSEXUAL_FLAG", "graffiti_POLY_FLAG", "graffiti_POLYSEXUAL", "graffiti_POLY" ],
+    "fg": "graffiti_POLYSEXUAL_FLAG"
+  }
+]

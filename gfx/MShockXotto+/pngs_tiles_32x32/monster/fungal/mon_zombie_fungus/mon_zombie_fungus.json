@@ -1,0 +1,12 @@
+[
+  {
+    "id": "mon_zombie_fungus",
+    "fg": [
+      { "weight": 1, "sprite": "mon_zombie_fungus_0" },
+      { "weight": 1, "sprite": "mon_zombie_fungus_1" },
+      { "weight": 1, "sprite": "mon_zombie_fungus_2" },
+      { "weight": 1, "sprite": "mon_zombie_fungus_3" }
+    ],
+    "bg": [  ]
+  }
+]
