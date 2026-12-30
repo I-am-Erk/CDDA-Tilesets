@@ -1,0 +1,69 @@
+[
+  {
+    "id": [
+      "t_tree_chestnut_harvested_season_spring",
+      "t_tree_walnut_harvested_season_spring",
+      "t_tree_pecan_harvested_season_spring",
+      "t_tree_beech_harvested_season_spring",
+      "t_tree_chestnut_season_spring",
+      "t_tree_walnut_season_spring",
+      "t_tree_pecan_season_spring",
+      "t_tree_beech_season_spring"
+    ],
+    "fg": [ "t_tree_chestnut" ],
+    "bg": [ "t_grass_64x80" ],
+    "rotates": false
+  },
+  {
+    "id": [
+      "t_tree_chestnut_harvested_season_summe",
+      "t_tree_walnut_harvested_season_summer",
+      "t_tree_pecan_harvested_season_summer",
+      "t_tree_beech_harvested_season_summer",
+      "t_tree_chestnut_season_summer",
+      "t_tree_walnut_season_summer",
+      "t_tree_pecan_season_summer",
+      "t_tree_beech_season_summer"
+    ],
+    "fg": [ "t_tree_chestnut" ],
+    "bg": [ "t_grass_summer_64x80" ],
+    "rotates": false
+  },
+  {
+    "id": [
+      "t_tree_chestnut_harvested_season_autumn",
+      "t_tree_walnut_harvested_season_autumn",
+      "t_tree_pecan_harvested_season_autumn",
+      "t_tree_beech_harvested_season_autumn"
+    ],
+    "fg": [ "t_tree_chestnut_harvested_autumn" ],
+    "bg": [ "t_grass_autumn_64x80" ],
+    "rotates": false
+  },
+  {
+    "id": [
+      "t_tree_chestnut_season_autumn",
+      "t_tree_walnut_season_autumn",
+      "t_tree_pecan_season_autumn",
+      "t_tree_beech_season_autumn"
+    ],
+    "fg": [ "t_tree_chestnut_autumn" ],
+    "bg": [ "t_grass_autumn_64x80" ],
+    "rotates": false
+  },
+  {
+    "id": [
+      "t_tree_chestnut_harvested_season_winter",
+      "t_tree_walnut_harvested_season_winter",
+      "t_tree_pecan_harvested_season_winter",
+      "t_tree_beech_harvested_season_winter",
+      "t_tree_chestnut_season_winter",
+      "t_tree_walnut_season_winter",
+      "t_tree_pecan_season_winter",
+      "t_tree_beech_season_winter"
+    ],
+    "fg": [ "t_tree_chestnut_winter" ],
+    "bg": [ "t_grass_winter_64x80" ],
+    "rotates": false
+  }
+]
